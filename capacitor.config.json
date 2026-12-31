@@ -1,0 +1,8 @@
+{
+  "appId": "com.bikeservice.studio",
+  "appName": "Bike Service Studio",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
